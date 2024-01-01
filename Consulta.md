@@ -1,3 +1,5 @@
+## Manifiesto Creativo
+
 El **manifiesto creativo** es un documento que define los principios fundamentales de la programación reactiva, que es un paradigma de programación basado en el manejo de flujos de datos y cambios de estado de forma asíncrona, no bloqueante y declarativa
 
 El manifiesto creativo fue lanzado en el año 2013 por un grupo de desarrolladores liderado por Jonas Boner, y explica las razones y los beneficios de adoptar este enfoque para construir sistemas software más robustos, flexibles y escalables
